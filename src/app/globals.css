@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans Thai", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", "IBM Plex Sans Thai", ui-sans-serif, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --color-ink: #0A0B24;
+  --color-muted: #5B6190;
+  --color-line: #E3E5F2;
+  --color-surf: #F5F6FC;
+  --color-navy: #0F1133;
+  --color-brand: #5B4BFF;
+  --color-brand2: #22D3EE;
+}
+
+html { color: var(--color-ink); background: #fff; }
+.grad { background-image: linear-gradient(120deg, #7B5CFF, #22D3EE); }
+.grad-text { background-image: linear-gradient(120deg, #7B5CFF, #22D3EE); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.grid-bg { background-image: linear-gradient(#0A0B240A 1px, transparent 1px), linear-gradient(90deg, #0A0B240A 1px, transparent 1px); background-size: 64px 64px; }
+.input { width: 100%; border: 1px solid var(--color-line); border-radius: 12px; padding: 10px 14px; background: #fff; font-size: 15px; outline: none; }
+.input:focus { border-color: #7B5CFF; box-shadow: 0 0 0 3px #7B5CFF22; }
+.label { display: block; font-size: 14px; font-weight: 600; margin-bottom: 6px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border-radius: 12px; padding: 11px 20px; font-weight: 600; font-size: 15px; min-height: 44px; cursor: pointer; }
+.btn-primary { background-image: linear-gradient(120deg, #6C4DFF, #1FB8D6); color: #fff; }
+.btn-primary:hover { filter: brightness(1.05); }
+.btn-ghost { border: 1px solid var(--color-line); background: #fff; color: var(--color-ink); }
+.btn-ghost:hover { background: var(--color-surf); }
+.card { background: #fff; border: 1px solid var(--color-line); border-radius: 18px; }
+@media print { .no-print { display: none !important; } body { background: #fff; } }
