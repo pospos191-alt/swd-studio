@@ -27,3 +27,10 @@ npm run migrate   # สร้างตาราง
 npm run dev
 ```
 `npm run build` จะรัน migration ให้อัตโนมัติก่อน build
+
+## ผลงานของทีม: เครื่องมือ SAWASDEE COIN (SWD)
+
+ตัวอย่างระบบที่ทีมสร้างและเปิดใช้ฟรีที่ [swd-zetaphy.sawasdeecoin.com](https://swd-zetaphy.sawasdeecoin.com):
+ตรวจเหรียญ 14 เชน ([/audit](https://swd-zetaphy.sawasdeecoin.com/audit)) · Super AI ([/create-token?tab=super](https://swd-zetaphy.sawasdeecoin.com/create-token?tab=super)) · API และวิดเจ็ต ([/developers](https://swd-zetaphy.sawasdeecoin.com/developers)) · โอนแบบออฟไลน์ / จับมือ / แลกเปลี่ยนไม่ใช้เน็ต ([/send-offline](https://swd-zetaphy.sawasdeecoin.com/send-offline)) · กุญแจควอนตัม ([/quantum](https://swd-zetaphy.sawasdeecoin.com/quantum)) · สร้างเหรียญและ Launchpad ([/launchpad](https://swd-zetaphy.sawasdeecoin.com/launchpad))
+
+รายการเต็ม: [zetaphy README](https://github.com/pospos191-alt/zetaphy#every-swd-tool-one-by-one)
